@@ -3,7 +3,7 @@ import { MemberStatus, MemberType } from "../libs/enums/member.enum";
 
 const memberSchema = new Schema(
   {
-    MemberType: {
+    memberType: {
       type: String,
       enum: MemberType,
       default: MemberType.USER,
@@ -46,11 +46,11 @@ const memberSchema = new Schema(
     },
 
     memberPoints: {
-      type: String,
+      type: Number,
       default: 0,
     },
   },
   { timestamps: true }, // updatedAt, createdAt
 );
 
-export default mongoose.model("Model", memberSchema);
+export default mongoose.model("Member", memberSchema);
