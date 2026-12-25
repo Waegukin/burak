@@ -1,6 +1,7 @@
 import express from "express";
 import path from "path"; // core package
 import router from "./router";
+import routerAdmin from "./routerAdmin";
 
 /** 1-ENTRANCE */ // Kirish
 const app = express(); // app ni chaqirvolamiz
@@ -15,6 +16,7 @@ app.set("views", path.join(__dirname, "views")); // view sifatida ejs ni ishlati
 app.set("view engine", "ejs");
 
 /** 4-ROUTERS */
-app.use("/", router); // Middleware Design Pattern
+app.use("/admin", routerAdmin); // SSR: EJS
+app.use("/", router); // SPA: REACT     // Middleware Design Pattern
 
 export default app;
