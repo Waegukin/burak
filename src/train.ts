@@ -17,3 +17,16 @@ console.log(palindromCheck("NOMON"));
 // }
 
 // console.log(getSquareNumbers([1, 4, 7, 9]));
+
+/* 
+     Project Standarts:
+- Logging standards
+- Nmaing standards
+    function, method, variable => CAMEL        goHome
+    class => PASCAL                       MemberService
+    folder => KEBAB                     kebab-case
+    css => SNAKE                      snake_case 
+    
+    - Error handling
+    
+    */

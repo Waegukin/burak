@@ -1,6 +1,5 @@
 import dotenv from "dotenv"; // Dotenv package ni ichidan dotenv ni chaqirib beradi
 dotenv.config({ path: "src/.env" }); // execut qiladi
-
 import mongoose from "mongoose"; // mongoode ni chaqirdik
 import app from "./app";
 
