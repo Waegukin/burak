@@ -1,3 +1,20 @@
+// P-TASK
+
+// Shunday function yozing,
+//  u object qabul qilsin va arrayni object arrayga otkazib arrayni qaytarsin.
+// MASALAN: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]].
+
+/** 
+  * objectToArray — function ni nomi, obj — bu esa funksiyaga berilgan obyekt, 
+ Object.entries(obj) — obyektning property larini [key va value] juftliklariga aylantirdi 
+ */
+
+function objectToArrayEntries(obj) {
+  return Object.entries(obj);
+}
+
+console.log(objectToArrayEntries({ a: 10, b: 20 }));
+
 /** O-TASK
 Shunday function yozing, u har xil valuelardan iborat array qabul qilsin 
 va array ichidagi sonlar yigindisini hisoblab chiqqan javobni qaytarsin.
@@ -7,16 +24,16 @@ va array ichidagi sonlar yigindisini hisoblab chiqqan javobni qaytarsin.
  */
 
 // O Task
-function calculateSumOfNumbers(numbers) {
-  const result = numbers.reduce((total, curValue) => {
-    if (typeof curValue === "number") {
-      return total + curValue;
-    }
-    return total;
-  }, 0);
-  return result;
-}
-console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 100]));
+// function calculateSumOfNumbers(numbers) {
+//   const result = numbers.reduce((total, curValue) => {
+//     if (typeof curValue === "number") {
+//       return total + curValue;
+//     }
+//     return total;
+//   }, 0);
+//   return result;
+// }
+// console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 100]));
 
 // N Task  // AI dan biroz hint olib ishladim faqat hint deganda manabunaqa qildim nima deysan deb so'rab ishladim
 // function palindromCheck(word) {
