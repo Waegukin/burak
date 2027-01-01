@@ -1,3 +1,10 @@
+// Q TASK // Buni albatta AI bn hint berib olish orqali eng osonini ishlab ko'rdim
+function hasProperty(obj, key) {
+  return key in obj;
+}
+
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model"));
+
 // P-TASK
 
 // Shunday function yozing,
@@ -9,11 +16,11 @@
  Object.entries(obj) — obyektning property larini [key va value] juftliklariga aylantirdi 
  */
 
-function objectToArrayEntries(obj) {
-  return Object.entries(obj);
-}
+// function objectToArrayEntries(obj) {
+//   return Object.entries(obj);
+// }
 
-console.log(objectToArrayEntries({ a: 10, b: 20 }));
+// console.log(objectToArrayEntries({ a: 10, b: 20 }));
 
 /** O-TASK
 Shunday function yozing, u har xil valuelardan iborat array qabul qilsin 
